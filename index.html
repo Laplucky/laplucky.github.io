@@ -14,10 +14,10 @@
       <a class="site-name" href="#top">Homepage</a>
       <nav aria-label="Main navigation">
         <a href="#about-me">About Me</a>
+        <a href="#experience">Experience</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#honors-and-awards">Honors and Awards</a>
-        <a href="#internships">Internships</a>
       </nav>
     </div>
   </header>
@@ -45,14 +45,67 @@
     <main id="main" tabindex="-1">
       <section id="about-me" aria-labelledby="about-title">
         <h2 id="about-title"><span aria-hidden="true">👀</span> About Me</h2>
-        <p>Hello! I am a research master's student in the <strong>Foundation Model Research Center</strong> at the <strong>Institute of Automation, Chinese Academy of Sciences</strong>, co-advised by Prof. Jinqiao Wang and Assoc. Prof. Jianing Zhou. I received my bachelor's degree in Electronic and Information Engineering from <strong>Tianjin University</strong> in 2025.</p>
+        <p>Hello! I am a research master's student in the <strong>Foundation Model Research Center</strong> at the <strong>Institute of Automation, Chinese Academy of Sciences</strong>, co-advised by <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=7_BkyxEAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Prof. Jinqiao Wang</a> and <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=JqCX6_wAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Assoc. Prof. Jianing Zhou</a>. I received my bachelor's degree in Electronic and Information Engineering from <strong>Tianjin University</strong> in 2025.</p>
         <p>My research focuses on <strong>code and general agents, LLM post-training(RL/OPD)</strong>, and <strong>multimodal spatial reasoning</strong>.</p>
         <p>My recent work includes <a href="#m2a">M2A</a>, which uses model merging to transfer mathematical reasoning to language-model agents, and <a href="#madra">MADRA</a>, which uses multi-agent debate to assess physical risks in embodied planning. I also co-authored <a href="#sv-wam">SV-WAM</a>, a surround-view world-action model for autonomous driving.</p>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title"><span aria-hidden="true">💼</span> Experience</h2>
+        <ol class="experience-list" role="list">
+          <li class="experience-item">
+            <img class="experience-logo" src="assets/amap.png" width="144" height="144" alt="">
+            <div>
+              <div class="experience-heading">
+                <h3>Research Intern</h3>
+                <p class="experience-dates"><time datetime="2026-07">2026.07</time> – present</p>
+              </div>
+              <p class="experience-organization">AMAP, Alibaba Group</p>
+              <p class="experience-description">Distill dynamic spatial reasoning from video-based teachers into image-based models and build data synthesis pipelines for evaluating spatial reasoning in complex scenes.</p>
+              <p class="experience-focus"><strong>Research Focus</strong> · Spatial Intelligence, Multimodal Reasoning, OPD.</p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <img class="experience-logo" src="assets/li-auto.png" width="144" height="57" alt="">
+            <div>
+              <div class="experience-heading">
+                <h3>Research Intern</h3>
+                <p class="experience-dates"><time datetime="2025-12">2025.12</time> – <time datetime="2026-07">2026.07</time></p>
+              </div>
+              <p class="experience-organization">Li Auto</p>
+              <p class="experience-description">Researched post-training and model merging for coding agents, including <a href="#m2a">M2A</a>. Worked on context management and summary quality for long-horizon agent tasks.</p>
+              <p class="experience-focus"><strong>Research Focus</strong> · Coding Agent, LLM post-training, RLHF.</p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <img class="experience-logo" src="assets/casia.png" width="144" height="143" alt="">
+            <div>
+              <div class="experience-heading">
+                <h3>Research Master's Student</h3>
+                <p class="experience-dates"><time datetime="2025-09">2025.09</time> – present</p>
+              </div>
+              <p class="experience-organization">Institute of Automation, Chinese Academy of Sciences</p>
+              <p class="experience-description">Studying Pattern Recognition and Intelligent Systems in the Foundation Model Research Center.</p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <img class="experience-logo" src="assets/tianjin-university.png" width="144" height="135" alt="">
+            <div>
+              <div class="experience-heading">
+                <h3>Bachelor's Student</h3>
+                <p class="experience-dates"><time datetime="2021-09">2021.09</time> – <time datetime="2025-06">2025.06</time></p>
+              </div>
+              <p class="experience-organization">Tianjin University</p>
+              <p class="experience-description">Studied Electronic and Information Engineering.</p>
+            </div>
+          </li>
+        </ol>
       </section>
 
       <section id="news" aria-labelledby="news-title">
         <h2 id="news-title"><span aria-hidden="true">🔥</span> News</h2>
         <ul class="dated-list">
+          <li><time datetime="2026-11">2026.11</time> We submitted two papers, V2I-OPD and <a href="#sv-wam">SV-WAM</a>, to <strong>CVPR 2027</strong>.</li>
           <li><time datetime="2026-09">2026.09</time> Our <a href="https://arxiv.org/abs/2605.09879">M2A</a> was accepted by <strong>NeurIPS 2026</strong>.</li>
           <li><time datetime="2026-09">2026.09</time> We released the <a href="https://arxiv.org/abs/2609.03602">SV-WAM</a> preprint.</li>
           <li><time datetime="2026-04">2026.04</time> Our <a href="https://arxiv.org/abs/2511.21460">MADRA</a> was accepted by <strong>Findings of ACL 2026</strong>.</li>
@@ -62,8 +115,8 @@
       <section id="publications" aria-labelledby="publications-title">
         <h2 id="publications-title"><span aria-hidden="true">📝</span> Publications</h2>
         <article class="publication" id="m2a" aria-labelledby="m2a-title">
-          <a class="paper-image first-page" href="https://arxiv.org/pdf/2605.09879v2#page=1" aria-label="Open the first page of M2A">
-            <img src="assets/m2a-first-page.png" width="696" height="900" alt="First page of the M2A paper">
+          <a class="paper-image" href="assets/m2a-poster.jpg" aria-label="Open the M2A poster">
+            <img src="assets/m2a-poster.jpg" width="1900" height="1222" alt="M2A poster showing the motivation, method, and results">
           </a>
           <div>
             <h3 id="m2a-title">M2A: Synergizing Mathematical and Agentic Reasoning in Large Language Models</h3>
@@ -118,27 +171,6 @@
         </ul>
       </section>
 
-      <section id="internships" aria-labelledby="internships-title">
-        <h2 id="internships-title"><span aria-hidden="true">💻</span> Internships</h2>
-        <ul class="dated-list internships">
-          <li>
-            <p><time datetime="2026-07">2026.07</time> – <time datetime="2026-12">2026.12</time> <strong>Research Intern, Alibaba Amap</strong></p>
-            <ul>
-              <li><strong>Research Focus</strong> · Spatial Intelligence, Multimodal Reasoning, OPD.</li>
-              <li>Researched multimodal spatial reasoning and agents, including distilling dynamic spatial reasoning from video-based teachers into image-based models.</li>
-              <li>Built a data synthesis pipeline for evaluating dynamic spatial reasoning in complex scenes.</li>
-            </ul>
-          </li>
-          <li>
-            <p><time datetime="2025-12">2025.12</time> – <time datetime="2026-07">2026.07</time> <strong>Research Intern, Li Auto</strong></p>
-            <ul>
-              <li><strong>Research Focus</strong> · Coding Agent, LLM post-training, RLHF.</li>
-              <li>Researched post-training and model merging for coding agents, including <a href="#m2a">M2A</a>.</li>
-              <li>Worked on context management and summary quality for long-horizon agent tasks.</li>
-            </ul>
-          </li>
-        </ul>
-      </section>
     </main>
   </div>
 
