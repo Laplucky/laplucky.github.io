@@ -139,6 +139,23 @@ main h2 {
 
 main section > p + p { margin-top: .45rem; }
 
+.internship-callout {
+  margin-top: 1rem;
+  padding: 1rem clamp(1rem, 3vw, 1.4rem);
+  border-inline-start: .3rem solid #e66213;
+  border-radius: .55rem;
+  background: linear-gradient(105deg, #fff7e9, #ffebcc);
+}
+
+.internship-callout h3 {
+  margin-bottom: .35rem;
+  color: #9d3b09;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.internship-callout a { font-weight: 700; }
+
 .dated-list { margin: 0; padding-left: 1.65rem; }
 .dated-list > li + li { margin-top: .4rem; }
 .dated-list time { font-style: italic; }
